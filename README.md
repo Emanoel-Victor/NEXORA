@@ -38,6 +38,26 @@ e produtividade no dia a dia.
 A aplicação utiliza tecnologias modernas de
 desenvolvimento Front-end e Back-end.
 
+
+## 🧪 Contexto de desenvolvimento
+
+O NEXORA é um projeto experimental criado com auxílio
+de uma plataforma de geração automática de aplicações
+por inteligência artificial.
+
+Seu objetivo é explorar conceitos de SaaS, gestão
+empresarial, prototipação de sistemas, engenharia de
+prompts e integração de tecnologias modernas.
+
+O projeto faz parte do meu processo de aprendizado
+em desenvolvimento de software e experimentação
+com ferramentas de inteligência artificial.
+
+As tecnologias presentes no código representam a
+stack utilizada pela aplicação, não necessariamente
+meu nível de domínio individual sobre cada tecnologia.
+
+
 ---
 
 ## 🎯 Objetivos do sistema
